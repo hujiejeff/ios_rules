@@ -1,0 +1,43 @@
+# Spotify 流媒体分流规则
+# 用于小火箭（Shadowrocket）
+# 最后更新: 2026-07-14
+
+# Spotify 官方域名
+DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,spotifycdn.com
+DOMAIN-SUFFIX,spotifycodes.com
+DOMAIN-SUFFIX,scdn.co
+
+# Spotify API 和服务
+DOMAIN,api.spotify.com
+DOMAIN,api-partner.spotify.com
+DOMAIN,apresolve.spotify.com
+DOMAIN,audio.spotify.com
+DOMAIN,audio-gc.spotify.com
+DOMAIN,audio2.spotify.com
+DOMAIN,audio4.spotify.com
+DOMAIN,heads-fa.spotify.com
+DOMAIN,linuxtv.spotify.com
+
+# Spotify 广告和分析
+DOMAIN,ads.spotify.com
+DOMAIN,analytics.spotify.com
+DOMAIN,bouncer.spotify.com
+DOMAIN,httpcaptive.spotify.com
+
+# Spotify 登录和账户
+DOMAIN,login.spotify.com
+DOMAIN,accounts.spotify.com
+DOMAIN,www.spotify.com
+
+# Spotify 内容分发
+DOMAIN,p1-headlines-sprites.spotify.com
+DOMAIN,p1-images.spotify.com
+DOMAIN,p3-images.spotify.com
+DOMAIN,p4-images.spotify.com
+DOMAIN,t.spotify.com
+
+# IP 地址范围（可选）
+# IP-CIDR,35.186.224.0/19
+# IP-CIDR,35.192.0.0/11
+# IP-CIDR,64.233.160.0/19
